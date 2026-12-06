@@ -44,7 +44,7 @@
       font-weight: 700; font-size: 1.1rem; color: var(--accent);
       text-decoration: none; letter-spacing: 0.3px;
     }
-    .nav-links { display: flex; gap: 1.8rem; list-style: none; }
+    .nav-links { display: flex; gap: 1.4rem; list-style: none; }
     .nav-links a {
       color: var(--muted); text-decoration: none; font-size: 0.9rem;
       transition: color 0.2s;
@@ -274,6 +274,10 @@
       border: 1px solid rgba(63,185,80,0.2); display: inline-block; margin-top: 0.4rem;
     }
 
+    /* ── TEACHING / RESEARCH ── */
+    #research { background: var(--bg2); }
+    .course-code { color: var(--accent); font-weight: 600; margin-right: 0.5rem; }
+
     /* ── SKILLS ── */
     .skills-grid {
       display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1.5rem;
@@ -365,6 +369,8 @@
       <li><a href="#about">About</a></li>
       <li><a href="#education">Education</a></li>
       <li><a href="#experience">Experience</a></li>
+      <li><a href="#teaching">Teaching</a></li>
+      <li><a href="#research">Research</a></li>
       <li><a href="#projects">Projects</a></li>
       <li><a href="#publications">Publications</a></li>
       <li><a href="#skills">Skills</a></li>
@@ -387,13 +393,13 @@
   </div>
   <div class="hero-inner">
     <div class="hero-text fade-in">
-      <div class="hero-tag">Ph.D. Candidate · Drexel University</div>
+      <div class="hero-tag">Founding Tenure-Track Faculty · Quincy University</div>
       <h1>Md <span>Shakir</span><br/>Hossain</h1>
-      <p class="hero-subtitle">Electrical Engineer · RF/EM Simulation · Machine Learning</p>
+      <p class="hero-subtitle">Electrical Engineer · AI-Driven Wireless · Robotics</p>
       <p class="hero-desc">
-        Researching Radio Frequency sensing and indoor wireless systems at Drexel University.
-        Deep expertise in HFSS EM simulation, SDR platforms, and Python-based automation —
-        bridging the gap between high-frequency theory and real-world deployment.
+        I work on wireless communications, RF sensing, and machine learning for next-generation
+        networks, and I am expanding into robotics as Co-PI of the Robotics, Automation, and AI Lab
+        at Quincy University.
       </p>
       <div class="hero-btns">
         <a href="#contact" class="btn btn-primary">Get in Touch</a>
@@ -415,9 +421,16 @@
     <div class="about-grid fade-in">
       <div class="about-text">
         <p>
-          I'm an Electrical Engineer from Dhaka, Bangladesh, now based in Philadelphia, PA,
-          pursuing my Ph.D. at Drexel University. My research focuses on Radio Frequency (RF)
-          sensing and evaluation frameworks for indoor wireless systems.
+          I'm an Electrical Engineer from Dhaka, Bangladesh, and a founding tenure-track faculty
+          member of the engineering program at Quincy University in Quincy, Illinois. I also serve
+          as Co-PI of the university's Robotics, Automation, and AI Lab. My current research
+          direction encompasses both AI-driven wireless technologies and robotics.
+        </p>
+        <p>
+          I earned my Ph.D. in Electrical Engineering from Drexel University, where my doctoral
+          research investigated radio frequency sensing and reconfigurable beamforming transceivers
+          for next-generation indoor wireless applications, including indoor localization and
+          healthcare monitoring.
         </p>
         <p>
           I have deep hands-on expertise in high-frequency EM simulation (HFSS, CST), SDR
@@ -449,15 +462,15 @@
       <div class="about-info">
         <div class="info-row">
           <span class="info-label">Location</span>
-          <span class="info-val">Philadelphia, PA 19104, USA</span>
+          <span class="info-val">Quincy, IL, USA</span>
         </div>
         <div class="info-row">
-          <span class="info-label">Status</span>
-          <span class="info-val">Ph.D. Candidate (Expected Jun 2026)</span>
+          <span class="info-label">Position</span>
+          <span class="info-val">Founding Tenure-Track Faculty, Quincy University</span>
         </div>
         <div class="info-row">
           <span class="info-label">Research</span>
-          <span class="info-val">RF Sensing · Indoor Wireless Systems</span>
+          <span class="info-val">AI-Driven Wireless · Robotics</span>
         </div>
         <div class="info-row">
           <span class="info-label">Origin</span>
@@ -488,10 +501,10 @@
       <div class="edu-card">
         <div class="edu-icon">🎓</div>
         <div class="edu-body">
-          <div class="edu-degree">Ph.D. Candidate — Electrical Engineering</div>
+          <div class="edu-degree">Ph.D. — Electrical Engineering</div>
           <div class="edu-school">Drexel University</div>
           <div class="edu-meta">
-            <span class="edu-year">Expected Jun 2026</span>
+            <span class="edu-year">2026</span>
             <span class="edu-loc">📍 Philadelphia, PA</span>
           </div>
           <div class="edu-thesis">Thesis: Radio Frequency (RF) Sensing and Evaluation Frameworks for Indoor Wireless Systems</div>
@@ -503,8 +516,19 @@
           <div class="edu-degree">M.S. — Machine Learning Engineering</div>
           <div class="edu-school">Drexel University</div>
           <div class="edu-meta">
-            <span class="edu-year">Mar 2026</span>
+            <span class="edu-year">2026</span>
             <span class="edu-loc">📍 Philadelphia, PA</span>
+          </div>
+        </div>
+      </div>
+      <div class="edu-card">
+        <div class="edu-icon">🌱</div>
+        <div class="edu-body">
+          <div class="edu-degree">M.S. — Renewable Energy Technology</div>
+          <div class="edu-school">Dhaka University</div>
+          <div class="edu-meta">
+            <span class="edu-year">2018</span>
+            <span class="edu-loc">📍 Dhaka, Bangladesh</span>
           </div>
         </div>
       </div>
@@ -514,7 +538,7 @@
           <div class="edu-degree">B.Sc. — Electrical and Electronic Engineering</div>
           <div class="edu-school">Bangladesh University of Engineering and Technology (BUET)</div>
           <div class="edu-meta">
-            <span class="edu-year">May 2016</span>
+            <span class="edu-year">2016</span>
             <span class="edu-loc">📍 Dhaka, Bangladesh</span>
           </div>
         </div>
@@ -537,6 +561,22 @@
         <div class="timeline-dot"></div>
         <div class="timeline-card">
           <div class="timeline-header">
+            <span class="timeline-role">Founding Tenure-Track Faculty</span>
+            <span class="timeline-period">Fall 2026 – Present</span>
+          </div>
+          <div class="timeline-org">Quincy University · Quincy, IL</div>
+          <ul class="timeline-list">
+            <li>Co-PI of the Robotics, Automation, and AI Lab</li>
+            <li>Teaching undergraduate electrical and computer engineering courses</li>
+            <li>Developing hands-on laboratory experiences</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-card">
+          <div class="timeline-header">
             <span class="timeline-role">Adjunct Faculty</span>
             <span class="timeline-period">Jan 2026 – Mar 2026</span>
           </div>
@@ -554,7 +594,7 @@
         <div class="timeline-card">
           <div class="timeline-header">
             <span class="timeline-role">Graduate Research &amp; Teaching Assistant</span>
-            <span class="timeline-period">Jun 2021 – Present</span>
+            <span class="timeline-period">Jun 2021 – 2026</span>
           </div>
           <div class="timeline-org">Drexel University · Philadelphia, PA</div>
           <div class="sub-project">
@@ -600,6 +640,84 @@
             <li>Fiber-loss analysis and troubleshooting across routers, switches, MUX, BTS, Node B systems</li>
           </ul>
         </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- TEACHING -->
+<section id="teaching">
+  <div class="section-inner">
+    <div class="section-header fade-in">
+      <div class="section-eyebrow">Quincy University</div>
+      <h2 class="section-title">Teaching &amp; <span>Mentorship</span></h2>
+      <div class="divider"></div>
+    </div>
+    <div class="skills-grid fade-in">
+
+      <div class="skill-group">
+        <div class="skill-group-title">Fall 2026</div>
+        <ul class="timeline-list">
+          <li><span class="course-code">ENE 210</span>Introduction to Circuits</li>
+          <li><span class="course-code">ENE/ENM 240</span>Measurement and Instrumentation</li>
+          <li><span class="course-code">ENE 305</span>Foundations of Computer Engineering</li>
+          <li><span class="course-code">ENE 430</span>Electricity and Magnetism</li>
+        </ul>
+      </div>
+
+      <div class="skill-group">
+        <div class="skill-group-title">Spring 2027</div>
+        <ul class="timeline-list">
+          <li><span class="course-code">ENE 300</span>Linear Circuit Analysis</li>
+          <li><span class="course-code">ENM 310</span>Microprocessors with Lab</li>
+          <li><span class="course-code">ENE 325</span>Signals and Systems</li>
+          <li><span class="course-code">ENE 435</span>Power Systems</li>
+        </ul>
+      </div>
+
+      <div class="skill-group">
+        <div class="skill-group-title">Mentorship</div>
+        <ul class="timeline-list">
+          <li>Undergraduate research mentor, Robotics, Automation, and AI Lab</li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- RESEARCH -->
+<section id="research">
+  <div class="section-inner">
+    <div class="section-header fade-in">
+      <div class="section-eyebrow">Expertise &amp; Interests</div>
+      <h2 class="section-title">Re<span>search</span></h2>
+      <div class="divider"></div>
+    </div>
+    <div class="skills-grid fade-in">
+
+      <div class="skill-group">
+        <div class="skill-group-title">Areas of Expertise</div>
+        <ul class="timeline-list">
+          <li>Wireless communications and software-defined radio</li>
+          <li>RFID and medical sensing</li>
+          <li>Signal processing</li>
+          <li>Reconfigurable antenna systems</li>
+          <li>Site-specific ray tracing, digital twins, and channel emulation</li>
+          <li>Machine learning for next-generation networks</li>
+        </ul>
+      </div>
+
+      <div class="skill-group">
+        <div class="skill-group-title">Research Interests</div>
+        <ul class="timeline-list">
+          <li>Reconfigurable antennas and intelligent surfaces</li>
+          <li>AI-native wireless networks for 6G</li>
+          <li>Integrated sensing and communication</li>
+          <li>Wireless sensing for healthcare and smart environments</li>
+          <li>Connected robotics and autonomous systems</li>
+        </ul>
       </div>
 
     </div>
@@ -681,6 +799,15 @@
       <div class="divider"></div>
     </div>
     <div class="pub-list fade-in">
+
+      <div class="pub-card">
+        <div class="pub-year">2026</div>
+        <div class="pub-body">
+          <div class="pub-title">From Geometry to Bits: A Verified Site-Specific Ray-Tracing Workflow for 5G NR Cyclic-Prefix Suitability in Urban Digital Twins</div>
+          <div class="pub-venue">2026 International Conference on Future and Intelligent Communication and Networking (FICN)</div>
+          <div class="pub-badge">Conference Paper · Accepted</div>
+        </div>
+      </div>
 
       <div class="pub-card">
         <div class="pub-year">2025</div>
@@ -886,14 +1013,14 @@
           <div class="contact-icon">📍</div>
           <div>
             <div class="contact-label">Location</div>
-            <div class="contact-val">Philadelphia, PA 19104, USA</div>
+            <div class="contact-val">Quincy, IL, USA</div>
           </div>
         </div>
       </div>
       <div>
         <p class="contact-note">
           I'm always open to discussing <strong>research collaborations</strong>,
-          <strong>industry opportunities</strong> in RF/EM engineering or ML, or simply
+          <strong>industry partnerships</strong> in wireless systems, robotics, or ML, or simply
           connecting with fellow engineers and scientists.<br/><br/>
           Whether it's about signal integrity, antenna design, SDR platforms,
           indoor localization — or just a good conversation about sports or Bangla ambigrams —
@@ -906,7 +1033,7 @@
 
 <!-- FOOTER -->
 <footer>
-  <p>© 2026 Md Shakir Hossain · Philadelphia, PA · Built with care</p>
+  <p>© 2026 Md Shakir Hossain · Quincy, IL · Built with care</p>
 </footer>
 
 <script>
