@@ -261,6 +261,19 @@
       transition: border-color 0.2s;
     }
     .pub-card:hover { border-color: var(--accent); }
+    details.pub-card { display: block; }
+    .pub-summary {
+      display: flex; gap: 1.2rem; align-items: flex-start;
+      cursor: pointer; list-style: none;
+    }
+    .pub-summary::-webkit-details-marker { display: none; }
+    .pub-summary::marker { content: ''; }
+    .pub-chevron { margin-left: auto; color: var(--muted); font-size: 0.9rem; transition: transform 0.2s; }
+    details[open] .pub-chevron { transform: rotate(180deg); color: var(--accent); }
+    .pub-more { padding: 1rem 0 0.2rem calc(44px + 1.2rem); }
+    .pub-abstract { color: #c9d1d9; font-size: 0.85rem; line-height: 1.75; margin-bottom: 0.9rem; }
+    .pub-link { color: var(--accent); font-size: 0.82rem; font-weight: 600; text-decoration: none; }
+    .pub-link:hover { text-decoration: underline; }
     .pub-year {
       font-size: 0.85rem; font-weight: 800; color: var(--accent);
       min-width: 44px; padding-top: 2px;
@@ -360,6 +373,7 @@
     @media (max-width: 700px) {
       .about-grid, .contact-grid { grid-template-columns: 1fr; }
       .wave-wrap { display: none; }
+      .pub-more { padding-left: 0; }
     }
   </style>
 </head>
@@ -828,59 +842,101 @@
         </div>
       </div>
 
-      <div class="pub-card">
-        <div class="pub-year">2026</div>
-        <div class="pub-body">
-          <div class="pub-title">Radio Frequency (RF) Sensing and Evaluation Frameworks for Indoor Wireless Systems</div>
-          <div class="pub-venue">Drexel University</div>
-          <div class="pub-badge">Ph.D. Dissertation</div>
+      <details class="pub-card">
+        <summary class="pub-summary">
+          <div class="pub-year">2026</div>
+          <div class="pub-body">
+            <div class="pub-title">Radio Frequency (RF) Sensing and Evaluation Frameworks for Indoor Wireless Systems</div>
+            <div class="pub-venue">Drexel University</div>
+            <div class="pub-badge">Ph.D. Dissertation</div>
+          </div>
+          <span class="pub-chevron" aria-hidden="true">▾</span>
+        </summary>
+        <div class="pub-more">
+          <p class="pub-abstract">Indoor wireless systems are becoming increasingly important in healthcare, automation, asset tracking, and next-generation communication networks. In these environments, radio frequency (RF) signals are strongly shaped by walls, furniture, human presence, device placement, antenna behavior, blockage, and multipath. These interactions create both an opportunity and a challenge: they can provide useful information for sensing, but they also make reliable communication difficult in confined indoor spaces. This dissertation addresses these two needs by developing RF sensing and evaluation methods for indoor wireless systems, with emphasis on machine-learning-based sensing, adaptive link optimization, and reconfigurable propagation control. The sensing portion of this work demonstrates how ultra-high-frequency (UHF) radio-frequency identification (RFID) technology can be extended beyond identification and tracking to support practical indoor sensing applications. Two systems are developed: an RFID-based indoor localization method for position-aware indoor environments and an RFID-based intravenous fluid-level sensor for real-time healthcare monitoring. In both cases, machine learning is used to map complex RFID measurements to useful physical quantities, enabling low-cost and battery-free sensing with simple passive tags. The evaluation portion of this dissertation develops end-to-end frameworks for reconfigurable transceivers, including pattern-reconfigurable antennas and reconfigurable intelligent surfaces (RIS), for indoor millimeter-wave systems. These frameworks span three stages: full-wave EM simulation (HFSS, CST, openEMS), ray-tracing-based channel modeling with machine-learning-driven state selection and channel-tap reduction, and hardware-in-the-loop emulation. This dissertation also develops a fully automated Python-based RIS design and simulation workflow that streamlines parameterized unit-cell modeling, EM characterization, and integration with site-specific channel modeling, enabling repeated full-wave simulations, geometry updates, and far-field radiation-pattern extraction for distinct RIS on-off configurations. The emulation platform combines a wireless channel emulator, software-defined radios, and DragonRadio to support packet-level wireless experiments under repeatable channel conditions. This simulation-to-emulation pipeline enables realistic and repeatable evaluation of next-generation wireless systems under site-specific indoor propagation conditions.</p>
+          <a class="pub-link" href="https://doi.org/10.17918/00011414" target="_blank" rel="noopener">View publication ↗</a>
         </div>
-      </div>
+      </details>
 
-      <div class="pub-card">
-        <div class="pub-year">2025</div>
-        <div class="pub-body">
-          <div class="pub-title">Toward Realistic SDR-Based Emulation of Ray-Traced Millimeter-Wave Indoor Channels for Next-Generation Wireless Systems</div>
-          <div class="pub-venue">IEEE Journal of Radio Frequency Identification</div>
-          <div class="pub-badge">Journal Article · Equal Contribution</div>
+      <details class="pub-card">
+        <summary class="pub-summary">
+          <div class="pub-year">2025</div>
+          <div class="pub-body">
+            <div class="pub-title">Toward Realistic SDR-Based Emulation of Ray-Traced Millimeter-Wave Indoor Channels for Next-Generation Wireless Systems</div>
+            <div class="pub-venue">IEEE Journal of Radio Frequency Identification</div>
+            <div class="pub-badge">Journal Article · Equal Contribution</div>
+          </div>
+          <span class="pub-chevron" aria-hidden="true">▾</span>
+        </summary>
+        <div class="pub-more">
+          <p class="pub-abstract">The convergence of advancements in antenna technology with Machine Learning (ML) is envisioned to enhance coverage and capacity for wireless communication systems in complex and dynamic millimeter-wave (mmWave) indoor environments. These environments often experience significant performance variability due to user movement and obstacles. Our study highlights the potential benefits of combining reconfigurable antenna (RA) systems with ML to address mmWave propagation challenges in indoor environments. However, rigorous verification and validation are essential to ensure accurate modeling of mmWave propagation, which is inherently complex and challenging to evaluate experimentally. To circumvent costly, time-intensive, and non-repeatable real-world measurements, we introduce a hardware emulation framework. It enables realistic evaluation of non-stationary, ray-traced channel models with a large number of propagation paths. This framework integrates realistic channel coefficients from site-specific 3D ray-tracing scenarios with RA-equipped access points (APs) and user mobility features. It incorporates them into a software-defined radio (SDR)-based full-mesh wireless channel emulation system, enabling the coexistence of virtual and real nodes. We present experimental results from transceiver hardware-in-the-loop testing in this testbed. These results feature repeatable and controllable path loss and delays between communicating nodes. Experimental evaluations confirmed that intelligent state selection algorithms, particularly Thompson Sampling and UCB1-Tuned, significantly enhance system performance in terms of throughput and packet error rate, outperforming traditional omni-directional antenna configurations.</p>
+          <a class="pub-link" href="https://doi.org/10.1109/JRFID.2025.3586561" target="_blank" rel="noopener">View publication ↗</a>
         </div>
-      </div>
+      </details>
 
-      <div class="pub-card">
-        <div class="pub-year">2025</div>
-        <div class="pub-body">
-          <div class="pub-title">Generative AI for Wireless Interference Modeling: Text-Controlled Waveform Synthesis Using Stable Diffusion</div>
-          <div class="pub-venue">2025 IEEE Wireless and Microwave Technology Conference (WAMICON)</div>
-          <div class="pub-badge">Conference Paper</div>
+      <details class="pub-card">
+        <summary class="pub-summary">
+          <div class="pub-year">2025</div>
+          <div class="pub-body">
+            <div class="pub-title">Generative AI for Wireless Interference Modeling: Text-Controlled Waveform Synthesis Using Stable Diffusion</div>
+            <div class="pub-venue">2025 IEEE Wireless and Microwave Technology Conference (WAMICON)</div>
+            <div class="pub-badge">Conference Paper</div>
+          </div>
+          <span class="pub-chevron" aria-hidden="true">▾</span>
+        </summary>
+        <div class="pub-more">
+          <p class="pub-abstract">Modern communication systems face challenges in replicating jammer behaviors when interference parameters are unknown. This study explores the use of Stable Diffusion, fine-tuned with LoRA and DreamBooth, to generate high-level, text-based abstractions that characterize unknown interference patterns. By utilizing a single jammer and receiver, and providing spectrogram images of the received signals, the model is able to generate reasonable representations of the interference. Unlike traditional methods that rely on predefined signal models, our approach enables the synthesis of interference spectrograms without prior knowledge of jammer parameters or transmitted signals. By leveraging diffusion models, we provide a scalable and flexible framework for approximating and representing unknown interference, offering a novel direction for abstracted interference modeling in software-defined radio (SDR) systems.</p>
+          <a class="pub-link" href="https://doi.org/10.1109/WAMICON64429.2025.11004115" target="_blank" rel="noopener">View publication ↗</a>
         </div>
-      </div>
+      </details>
 
-      <div class="pub-card">
-        <div class="pub-year">2024</div>
-        <div class="pub-body">
-          <div class="pub-title">Machine Learning-Driven State Selection Method for Millimeter-Wave Reconfigurable Array Antenna With 360° Beam Scanning</div>
-          <div class="pub-venue">2024 IEEE International Conference on Wireless for Space and Extreme Environments (WiSEE)</div>
-          <div class="pub-badge">Conference Paper</div>
+      <details class="pub-card">
+        <summary class="pub-summary">
+          <div class="pub-year">2024</div>
+          <div class="pub-body">
+            <div class="pub-title">Machine Learning-Driven State Selection Method for Millimeter-Wave Reconfigurable Array Antenna With 360° Beam Scanning</div>
+            <div class="pub-venue">2024 IEEE International Conference on Wireless for Space and Extreme Environments (WiSEE)</div>
+            <div class="pub-badge">Conference Paper</div>
+          </div>
+          <span class="pub-chevron" aria-hidden="true">▾</span>
+        </summary>
+        <div class="pub-more">
+          <p class="pub-abstract">Reconfigurable antennas can enhance 5G network coverage and capacity by dynamically adapting their characteristics to overcome propagation challenges in millimeter-wave (mmWave) environments. In this paper, we first present a single-fed cylindrical conformal antenna with beam-steering capabilities to support full 360° azimuthal scanning. The antenna has eight cascading 4×2 subarrays (i.e., a 4×16 array) operating at 28 GHz and is fed by a reconfigurable feeding network, which enables electrical switching between the subarrays to generate eight distinct radiation beams (states). The switching mechanism is implemented through the integration of PIN diodes within the antenna’s feeding network, modeled as a lumped RLC boundary in the full-wave simulation. Next, machine learning (ML) techniques are integrated into the state-selection optimization method based on the simulation data to select or predict the optimal beam that enhances network performance. We developed a low-complexity, fast-converging state-selection algorithm suitable for real-time applications and capable of adapting to dynamic environments. Using ray-tracing simulations, we modeled a single-user, single radio frequency (RF) chain mmWave communication system, where only one antenna state can transmit at a time. The received power at each antenna state was then used as the reward metric for the state-selection algorithm.</p>
+          <a class="pub-link" href="https://doi.org/10.1109/WiSEE61249.2024.10850376" target="_blank" rel="noopener">View publication ↗</a>
         </div>
-      </div>
+      </details>
 
-      <div class="pub-card">
-        <div class="pub-year">2023</div>
-        <div class="pub-body">
-          <div class="pub-title">Passive UHF RFID-Based Real-Time Intravenous Fluid Level Sensor</div>
-          <div class="pub-venue">IEEE Sensors Journal</div>
-          <div class="pub-badge">Journal Article · Equal Contribution</div>
+      <details class="pub-card">
+        <summary class="pub-summary">
+          <div class="pub-year">2023</div>
+          <div class="pub-body">
+            <div class="pub-title">Passive UHF RFID-Based Real-Time Intravenous Fluid Level Sensor</div>
+            <div class="pub-venue">IEEE Sensors Journal</div>
+            <div class="pub-badge">Journal Article · Equal Contribution</div>
+          </div>
+          <span class="pub-chevron" aria-hidden="true">▾</span>
+        </summary>
+        <div class="pub-more">
+          <p class="pub-abstract">Ultrahigh frequency (UHF) passive radio frequency identification (RFID) tag-based sensors are proposed for intravenous (IV) fluid level monitoring in medical Internet of Things (IoT) applications. Two versions of the sensor are proposed: a binary sensor (i.e., full versus empty state sensing) and a real-time (i.e., continuous level) sensor. The operating principle is demonstrated using full-wave electromagnetic simulation at 910 MHz and validated with experimental results. Generalized Additive Model (GAM) and random forest algorithms are employed for each interrogation dataset. Real-time sensing is accomplished with small deviations across the models. A minimum of 72% and a maximum of 97% of cases are within a 20% error for the GAM model and 62% to 98% for the random forest model. The proposed sensor is battery-free, lightweight, low-cost, and highly reliable. The read range of the proposed sensor is 4.6 m.</p>
+          <a class="pub-link" href="https://doi.org/10.1109/JSEN.2023.3342129" target="_blank" rel="noopener">View publication ↗</a>
         </div>
-      </div>
+      </details>
 
-      <div class="pub-card">
-        <div class="pub-year">2022</div>
-        <div class="pub-body">
-          <div class="pub-title">UHF RFID Tag Localization Using Pattern Reconfigurable Reader Antenna</div>
-          <div class="pub-venue">IEEE 22nd Annual Wireless and Microwave Technology Conference (WAMICON)</div>
-          <div class="pub-badge">Conference Paper</div>
+      <details class="pub-card">
+        <summary class="pub-summary">
+          <div class="pub-year">2022</div>
+          <div class="pub-body">
+            <div class="pub-title">UHF RFID Tag Localization Using Pattern Reconfigurable Reader Antenna</div>
+            <div class="pub-venue">IEEE 22nd Annual Wireless and Microwave Technology Conference (WAMICON)</div>
+            <div class="pub-badge">Conference Paper</div>
+          </div>
+          <span class="pub-chevron" aria-hidden="true">▾</span>
+        </summary>
+        <div class="pub-more">
+          <p class="pub-abstract">Passive ultra high frequency (UHF) radio frequency identification (RFID) tags have the potential to find ubiquitous use in indoor object tracking, localization, and contact tracing. We propose a machine learning-based method for RFID indoor localization using a pattern reconfigurable UHF RFID reader antenna array. The received signal strength indicator (RSSI) values (from 10,000 tags) recorded at the reader antenna units are used as features to evaluate the machine learning models with a train-test split of 75%-25%. The training and testing data is generated by a wireless ray tracing simulator. Five machine learning models: random forest regressor, decision tree regressor, Nu support vector regressor, k nearest regressor, and kernel ridge regressor are compared. Random forest regressor has the lowest localization error both in terms of average Euclidean distance (AED) and root-mean-square error (RMSE). For random forest regressor, localization error results show that 90% of the tags are within 1 meter of their true position, and 67% are within 50 cm of their true position based on Euclidean distance.</p>
+          <a class="pub-link" href="https://doi.org/10.1109/WAMICON53991.2022.9786069" target="_blank" rel="noopener">View publication ↗</a>
         </div>
-      </div>
+      </details>
 
     </div>
   </div>
