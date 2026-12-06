@@ -124,14 +124,6 @@
     }
     .btn-outline:hover { border-color: var(--accent); color: var(--accent); transform: translateY(-1px); }
 
-    .hero-stats {
-      display: flex; gap: 2.5rem; margin-top: 2.5rem;
-      flex-wrap: wrap;
-    }
-    .stat-item { text-align: left; }
-    .stat-num { font-size: 1.8rem; font-weight: 800; color: var(--accent); }
-    .stat-label { font-size: 0.78rem; color: var(--muted); text-transform: uppercase; letter-spacing: 1px; }
-
     /* ── SECTION BASE ── */
     section { padding: 5rem 2rem; }
     .section-inner { max-width: 1100px; margin: 0 auto; }
@@ -360,7 +352,6 @@
     @media (max-width: 700px) {
       .about-grid, .contact-grid { grid-template-columns: 1fr; }
       .wave-wrap { display: none; }
-      .hero-stats { gap: 1.5rem; }
     }
   </style>
 </head>
@@ -408,24 +399,6 @@
         <a href="#contact" class="btn btn-primary">Get in Touch</a>
         <a href="#publications" class="btn btn-outline">View Publications</a>
         <a href="https://github.com/shakiritis" target="_blank" class="btn btn-outline">GitHub</a>
-      </div>
-      <div class="hero-stats">
-        <div class="stat-item">
-          <div class="stat-num">3+</div>
-          <div class="stat-label">Publications</div>
-        </div>
-        <div class="stat-item">
-          <div class="stat-num">5+</div>
-          <div class="stat-label">Years Research</div>
-        </div>
-        <div class="stat-item">
-          <div class="stat-num">3</div>
-          <div class="stat-label">Degrees</div>
-        </div>
-        <div class="stat-item">
-          <div class="stat-num">360°</div>
-          <div class="stat-label">mmWave Beam Coverage</div>
-        </div>
       </div>
     </div>
   </div>
