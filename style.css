@@ -1,0 +1,109 @@
+/* Md Shakir Hossain: plain academic layout, one centered reading column. */
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: #fff;
+  color: #222;
+  font-family: "Times New Roman", Times, "Liberation Serif", serif;
+  font-size: 14pt;
+  line-height: 1.5;
+  overflow-wrap: break-word;
+}
+a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: 4px; }
+a:hover { color: #1f4e79; }
+a:focus-visible, summary:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
+.skip { position: absolute; left: -9999px; }
+.skip:focus { left: 10px; top: 10px; background: #fff; padding: 10px; }
+
+/* Header: name, then the page links */
+header, main, footer { max-width: 1050px; margin: 0 auto; padding-left: 35px; padding-right: 35px; }
+header { text-align: center; padding-top: 44px; padding-bottom: 28px; border-bottom: 1px solid #ddd; }
+.brand { font-size: 36px; letter-spacing: 3px; text-decoration: none; }
+nav { display: flex; justify-content: center; flex-wrap: wrap; gap: 10px 22px; margin-top: 22px; font-size: 15px; }
+nav a { text-decoration: none; }
+nav a[aria-current="page"] { text-decoration: underline; text-underline-offset: 5px; }
+
+/* Reading column */
+main { max-width: 830px; padding-top: 30px; padding-bottom: 40px; }
+h1 { font-size: 36px; font-weight: normal; line-height: 1.25; margin: 0 0 18px; }
+h2 { font-size: 25px; font-weight: normal; line-height: 1.35; margin: 0 0 10px; }
+h3 { font-size: 21px; font-weight: normal; line-height: 1.4; margin: 0 0 6px; }
+p { margin: 0 0 12px; }
+ul { margin: 6px 0 0; padding-left: 22px; }
+li { margin: 5px 0; }
+ul.plain { list-style: none; padding-left: 0; }
+.lead { font-size: 18px; color: #555; margin-top: -8px; }
+
+/* Home: research overview figure */
+.overview { max-width: 760px; margin: 6px auto 26px; }
+.flow { display: grid; grid-template-columns: 1fr auto 1fr auto 1fr auto 1fr; align-items: stretch; gap: 0 8px; }
+.stage, .apps { border: 1px solid #1f4e79; background: rgba(31, 78, 121, 0.05); text-align: center; padding: 12px 8px; }
+.stage b, .apps b { display: block; font-weight: normal; font-size: 16px; line-height: 1.25; color: #1f2a44; }
+.stage span { display: block; font-size: 13px; line-height: 1.35; color: #444; margin-top: 6px; }
+.stage i { display: block; font-size: 12px; color: #666; margin-top: 6px; }
+.arrow, .down { color: #1f4e79; font-size: 20px; display: flex; align-items: center; justify-content: center; }
+.down { margin: 4px 0; }
+.apps span { display: block; font-size: 14px; color: #444; margin-top: 4px; }
+.overview figcaption { font-size: 11px; color: #666; margin-top: 6px; text-align: right; }
+
+/* Home: biography with indented paragraphs, then a small fact grid */
+.bio { max-width: 760px; margin: 8px auto 0; }
+.bio p { margin: 0; text-indent: 2em; }
+.bio p:first-child { text-indent: 0; }
+.facts {
+  max-width: 760px; margin: 30px auto 0;
+  display: grid; grid-template-columns: 1fr 1fr; gap: 16px 50px;
+  border-top: 1px solid #ddd; padding-top: 24px; font-size: 16px;
+}
+.facts .wide { grid-column: 1 / -1; }
+.facts span { display: block; font-size: 13px; color: #555; letter-spacing: 1px; text-transform: uppercase; }
+
+/* Dated rows: year on the left (publications, education) */
+.entry { display: flex; gap: 26px; padding: 20px 0; border-bottom: 1px solid #eee; }
+.entry > div { flex: 1; min-width: 0; }
+.year { flex: 0 0 44px; font-size: 14px; color: #555; padding-top: 5px; }
+.meta { font-size: 16px; color: #444; margin-bottom: 6px; }
+.links { display: flex; flex-wrap: wrap; gap: 6px 20px; font-size: 14px; }
+.links span { color: #555; }
+details { margin-top: 8px; font-size: 14px; }
+summary { cursor: pointer; width: max-content; }
+.abstract { font-size: 16px; margin: 10px 0 0; }
+
+/* Undated items (experience, projects, skills) */
+.item { padding: 20px 0; border-bottom: 1px solid #eee; }
+.item:last-child { border-bottom: 0; }
+.sub { font-style: italic; margin: 14px 0 0; }
+.tags { font-size: 14px; color: #555; margin: 0; }
+.block { padding: 22px 0; border-top: 1px solid #ddd; margin-top: 10px; }
+.code { display: inline-block; min-width: 7.5em; }
+.block > h3 { margin-top: 18px; }
+.block > h2 + h3 { margin-top: 6px; }
+.course { font-size: 17px; margin: 0 0 2px; }
+.qcourse { margin: 0 0 16px; }
+.qtitle { margin: 0 0 4px; }
+.desc { font-size: 16px; color: #333; margin: 0 0 4px 140px; }
+.note { font-size: 15px; color: #555; }
+.profilelinks { display: flex; flex-wrap: wrap; gap: 22px; }
+
+/* Footer */
+footer {
+  border-top: 1px solid #ddd; padding-top: 20px; padding-bottom: 24px; font-size: 14px;
+  display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 12px 32px; text-align: center;
+}
+.footerlinks { display: flex; flex-wrap: wrap; justify-content: center; gap: 22px; }
+
+@media (max-width: 700px) {
+  header, main, footer { padding-left: 22px; padding-right: 22px; }
+  header { padding-top: 25px; }
+  .brand { font-size: 30px; letter-spacing: 2px; }
+  nav { gap: 12px 19px; }
+  h1 { font-size: 30px; }
+  .entry { flex-direction: column; gap: 2px; }
+  .year { flex-basis: auto; padding-top: 0; }
+  .facts { grid-template-columns: 1fr; }
+  .flow { grid-template-columns: 1fr; gap: 0; }
+  .arrow { transform: rotate(90deg); margin: 2px 0; }
+  .code { min-width: 0; margin-right: 6px; }
+  .desc { margin-left: 0; }
+}
